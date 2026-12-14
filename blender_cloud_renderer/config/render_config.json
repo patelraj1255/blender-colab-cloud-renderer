@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0.0",
+  "local": {
+    "blender_executable": "blender",
+    "ffmpeg_executable": "ffmpeg",
+    "ffprobe_executable": "ffprobe",
+    "staging_dir": "staging",
+    "logs_dir": "logs",
+    "registry_file": "config/project_registry.json",
+    "allow_local_render": false,
+    "min_free_disk_mb_c": 500,
+    "min_free_disk_mb_workspace": 1024
+  },
+  "google_drive": {
+    "root_folder_name": "Blender_Cloud_Rendering",
+    "auth_mode": "oauth_desktop",
+    "client_secrets_file": "config/google_oauth_client.json",
+    "service_account_file": "config/google_service_account.json",
+    "token_file": "config/google_token.json",
+    "scopes": [
+      "https://www.googleapis.com/auth/drive"
+    ],
+    "chunk_size_mb": 16,
+    "max_retries": 5,
+    "retry_backoff_seconds": 2.0
+  },
+  "render_defaults": {
+    "preserve_project_settings": true,
+    "default_profile": {
+      "resolution_x": 1920,
+      "resolution_y": 1080,
+      "resolution_percentage": 100,
+      "fps": 60,
+      "file_format": "PNG",
+      "color_mode": "RGBA",
+      "color_depth": "8"
+    },
+    "presets": {
+      "1080p60": {
+        "resolution_x": 1920,
+        "resolution_y": 1080,
+        "resolution_percentage": 100,
+        "fps": 60,
+        "file_format": "PNG"
+      },
+      "4k60": {
+        "resolution_x": 3840,
+        "resolution_y": 2160,
+        "resolution_percentage": 100,
+        "fps": 60,
+        "file_format": "PNG"
+      },
+      "4k30": {
+        "resolution_x": 3840,
+        "resolution_y": 2160,
+        "resolution_percentage": 100,
+        "fps": 30,
+        "file_format": "PNG"
+      },
+      "1080p24": {
+        "resolution_x": 1920,
+        "resolution_y": 1080,
+        "resolution_percentage": 100,
+        "fps": 24,
+        "file_format": "PNG"
+      },
+      "720p30": {
+        "resolution_x": 1280,
+        "resolution_y": 720,
+        "resolution_percentage": 100,
+        "fps": 30,
+        "file_format": "PNG"
+      },
+      "1440p60": {
+        "resolution_x": 2560,
+        "resolution_y": 1440,
+        "resolution_percentage": 100,
+        "fps": 60,
+        "file_format": "PNG"
+      },
+      "reels1080": {
+        "resolution_x": 1080,
+        "resolution_y": 1920,
+        "resolution_percentage": 100,
+        "fps": 60,
+        "file_format": "PNG"
+      }
+    },
+    "video_encoding": {
+      "codec": "libx264",
+      "pixel_format": "yuv420p",
+      "crf": 16,
+      "preset": "slow",
+      "audio_codec": "aac",
+      "audio_bitrate": "192k",
+      "output_filename": "final_video.mp4",
+      "delete_source_frames": false
+    }
+  },
+  "colab": {
+    "notebook_path": "colab/Blender_Cloud_Renderer.ipynb",
+    "notebook_drive_name": "Blender_Cloud_Renderer.ipynb",
+    "notebook_url": "",
+    "batch_size": 5,
+    "max_frame_retries": 3,
+    "min_valid_png_bytes": 512,
+    "blender_download_base_url": "https://download.blender.org/release",
+    "preferred_cycles_backends": [
+      "OPTIX",
+      "CUDA",
+      "CPU"
+    ],
+    "allow_cpu_fallback_without_prompt": false
+  }
+}
+

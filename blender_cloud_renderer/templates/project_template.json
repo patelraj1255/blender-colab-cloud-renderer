@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0.0",
+  "project_id": "Project_001",
+  "project_name": "Untitled",
+  "created_at_utc": "",
+  "updated_at_utc": "",
+  "status": "prepared",
+  "source_blend": {
+    "original_path": "",
+    "packaged_relpath": "",
+    "sha256": "",
+    "size_bytes": 0,
+    "blender_version": "",
+    "is_packed": false
+  },
+  "scene_inspection": {
+    "active_scene": "Scene",
+    "scenes": [],
+    "active_camera": null,
+    "cameras": [],
+    "frame_start": 1,
+    "frame_end": 250,
+    "frame_step": 1,
+    "total_frames": 250,
+    "fps": 24,
+    "fps_base": 1.0,
+    "effective_fps": 24.0,
+    "render_engine": "BLENDER_EEVEE",
+    "resolution_x": 1920,
+    "resolution_y": 1080,
+    "resolution_percentage": 100,
+    "samples": 64,
+    "file_format": "PNG",
+    "color_mode": "RGBA",
+    "color_depth": "8",
+    "has_audio_strips": false,
+    "audio_tracks": [],
+    "features_detected": {
+      "armatures": [],
+      "actions": [],
+      "particle_systems": [],
+      "geometry_nodes": [],
+      "linked_libraries": [],
+      "caches": [],
+      "external_textures": [],
+      "fonts": [],
+      "sounds": [],
+      "movies": [],
+      "volumes": []
+    }
+  },
+  "render_settings": {
+    "mode": "preserve_project",
+    "project_original": {},
+    "overrides": {},
+    "effective": {
+      "scene_name": "Scene",
+      "resolution_x": 1920,
+      "resolution_y": 1080,
+      "resolution_percentage": 100,
+      "fps": 60,
+      "fps_base": 1.0,
+      "effective_fps": 60.0,
+      "frame_start": 1,
+      "frame_end": 250,
+      "frame_step": 1,
+      "engine": "BLENDER_EEVEE",
+      "samples": 64,
+      "file_format": "PNG",
+      "color_mode": "RGBA",
+      "color_depth": "8",
+      "retime_to_fps": false
+    }
+  },
+  "dependencies": {
+    "packed_count": 0,
+    "external_copied": [],
+    "unresolved": [],
+    "warnings": []
+  },
+  "files": [],
+  "drive": {
+    "root_folder_name": "Blender_Cloud_Rendering",
+    "root_folder_id": "",
+    "project_folder_id": "",
+    "subfolders": {
+      "source": "",
+      "assets": "",
+      "frames": "",
+      "output": "",
+      "logs": ""
+    },
+    "manifest_file_id": ""
+  },
+  "rendering": {
+    "batch_size": 20,
+    "completed_frames": [],
+    "missing_frames": [],
+    "corrupted_frames": [],
+    "failed_frames": [],
+    "last_checkpoint_utc": "",
+    "colab_runtime_info": {}
+  },
+  "output": {
+    "video_relpath": "output/final_video.mp4",
+    "video_drive_file_id": "",
+    "video_verified": false,
+    "video_metadata": {}
+  }
+}

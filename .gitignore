@@ -1,0 +1,23 @@
+# Credentials & OAuth tokens (NEVER commit these)
+**/config/google_oauth_client.json
+**/config/google_service_account.json
+**/config/google_token.json
+**/config/project_registry.json
+*.credentials.json
+
+# Runtime staging, rendered frames, and logs
+**/staging/
+**/logs/*
+!**/logs/.gitkeep
+
+# Python & test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Local Blender backup/test files
+*.blend
+*.blend1
+*.blend2
